@@ -1,0 +1,24 @@
+{
+  "critical": [
+    "Emergency Medicine",
+    "Intensive Care Unit (ICU)",
+    "Trauma Surgery"
+  ],
+  "urgent": [
+    "Cardiology",
+    "Neurology",
+    "Pulmonology",
+    "Gastroenterology"
+  ],
+  "moderate": [
+    "Orthopedics",
+    "Dermatology",
+    "Otolaryngology (ENT)",
+    "Urology"
+  ],
+  "mild": [
+    "General Practice",
+    "Family Medicine",
+    "Primary Care"
+  ]
+}

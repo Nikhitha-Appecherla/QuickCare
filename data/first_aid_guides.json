@@ -1,0 +1,35 @@
+{
+  "headache": {
+    "immediate_actions": [
+      "Move to a quiet, dark room",
+      "Rest and relax",
+      "Apply cold or warm compress to forehead"
+    ],
+    "do_not": [
+      "Don't overuse pain medications"
+    ],
+    "when_to_call_emergency": "If accompanied by fever, stiff neck, or vision changes"
+  },
+  "cuts_and_wounds": {
+    "immediate_actions": [
+      "Stop the bleeding by applying pressure",
+      "Wash with clean water",
+      "Apply antibiotic ointment and bandage"
+    ],
+    "do_not": [
+      "Don't leave deep wounds untreated"
+    ],
+    "when_to_call_emergency": "If bleeding doesn't stop after 10 minutes or wound is deep"
+  },
+  "fever": {
+    "immediate_actions": [
+      "Take temperature",
+      "Drink plenty of fluids",
+      "Rest in a cool environment"
+    ],
+    "do_not": [
+      "Don't ignore high fevers (>103°F/39.4°C)"
+    ],
+    "when_to_call_emergency": "If fever persists beyond 3 days or reaches 104°F/40°C"
+  }
+}
